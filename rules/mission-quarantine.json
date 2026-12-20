@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "source": "Hand-written (not produced by the replay). Families never offered, also not under EDO_MISSION_OPTIN=all or a group key; naming the key on its own offers it (owner capture). Missions already accepted keep being served. Families whose scenario encounter is not served are filtered separately (NativeEncounterServing).",
+  "families": {
+    "OnFootHackUpload": {
+      "reason": "Mission audit 2026-11-21 F-04: the upload is served now (ME_HackUpload_Covert, k89 AddExpectedData, MissionDataUploaded, PUT uploaddata), but k89's effect on the data port and report kind 30 are INFERRED. Back on after one live run on the test server (docs/missions/HACK-UPLOAD-CAPTURE.md; capture C-1 only if that run fails).",
+      "date": "2026-11-21"
+    },
+    "OnFootHackUploadOvert": {
+      "reason": "As OnFootHackUpload (F-04): served with ME_HackUpload; back on after the same live run.",
+      "date": "2026-11-21"
+    },
+    "OnFootOnslaughtOffline": {
+      "reason": "Mission audit 2026-11-21 F-08, F-09 (2026-11-21 development): it now targets only settlements served Offline / Offline_Damaged_Human and holds no kill authority, but its hidden kill counter names the settlement owner with the Scavenger tag, and the scavengers' faction is unknown, so the client may never count their kills; the official encounter ME_Onslaught_Offline (clearance on MassacreComplete) is not served. Name the key alone to live-test the kill count.",
+      "date": "2026-11-21"
+    }
+  }
+}

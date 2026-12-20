@@ -1,0 +1,158 @@
+{
+  "format": "edo-server-data-catalogue/1",
+  "entries": [
+    {
+      "path": "native-resources-337337",
+      "kind": "dir",
+      "required": true
+    },
+    {
+      "path": "store2",
+      "kind": "dir",
+      "required": true
+    },
+    {
+      "path": "reference-prices-337337.json",
+      "kind": "file",
+      "required": true,
+      "setting": "EDO_REFERENCE_PRICES_337337"
+    },
+    {
+      "path": "security-levels-337337.json",
+      "kind": "file",
+      "required": true,
+      "setting": "EDO_SECURITY_LEVELS_337337"
+    },
+    {
+      "path": "manifest.json",
+      "kind": "reference-library",
+      "required": true
+    },
+    {
+      "path": "media",
+      "kind": "dir",
+      "required": true
+    },
+    {
+      "path": "economy-20261029c-test",
+      "kind": "dir",
+      "required": true,
+      "setting": "EDO_ECONOMY_PACK"
+    },
+    {
+      "path": "reference-prices-20261117-lockedhulls.json",
+      "kind": "file",
+      "required": true,
+      "setting": "EDO_REFERENCE_PRICES"
+    },
+    {
+      "path": "engineering-recipes-20261102.json",
+      "kind": "file",
+      "required": true,
+      "setting": "EDO_ENGINEERING_RECIPES"
+    },
+    {
+      "path": "pinned-starsystems",
+      "kind": "dir",
+      "required": true,
+      "setting": "EDO_PINNED_STARSYSTEMS"
+    },
+    {
+      "path": "galaxy/station-pack",
+      "kind": "dir",
+      "required": true
+    },
+    {
+      "path": "galaxy/body-pack",
+      "kind": "dir",
+      "required": true
+    },
+    {
+      "path": "galaxy/deep-pack",
+      "kind": "dir",
+      "required": false
+    },
+    {
+      "path": "powerplay-20261027",
+      "kind": "dir",
+      "required": false,
+      "setting": "EDO_POWERPLAY_PACK"
+    },
+    {
+      "path": "rpc67-overrides-20261029",
+      "kind": "dir",
+      "required": false,
+      "setting": "EDO_POSTGEN_OVERRIDES"
+    },
+    {
+      "path": "module-catalogue-20261029.json",
+      "kind": "file",
+      "required": false,
+      "setting": "EDO_MODULE_CATALOGUE"
+    },
+    {
+      "path": "system-poi-overlay.json",
+      "kind": "file",
+      "required": true,
+      "setting": "EDO_SYSTEM_POI_OVERLAY"
+    },
+    {
+      "path": "surface-keep-populated-20261213.json",
+      "kind": "file",
+      "required": true,
+      "setting": "EDO_SURFACE_KEEP"
+    },
+    {
+      "path": "scenario-templates-ground-encounters-20261111b.json",
+      "kind": "file",
+      "required": false,
+      "setting": "EDO_SCENARIO_TEMPLATES"
+    },
+    {
+      "path": "conflicts/conflict-overrides-barnards.json",
+      "kind": "file",
+      "required": false,
+      "setting": "EDO_CONFLICT_OVERRIDES"
+    },
+    {
+      "path": "entitlements-20261101.json",
+      "kind": "file",
+      "required": false,
+      "setting": "EDO_ENTITLEMENTS"
+    },
+    {
+      "path": "community-goals/community-goals.json",
+      "kind": "file",
+      "required": false,
+      "setting": "EDO_COMMUNITY_GOALS"
+    },
+    {
+      "path": "director-galaxy.json.gz",
+      "kind": "file",
+      "required": false
+    },
+    {
+      "path": "director-campaign.json.gz",
+      "kind": "file",
+      "required": false
+    },
+    {
+      "path": "npc-carrier-routes.json",
+      "kind": "file",
+      "required": false,
+      "setting": "EDO_NPC_CARRIERS"
+    },
+    {
+      "path": "operations-pack-20261113d.json",
+      "kind": "file",
+      "required": false,
+      "setting": "EDO_OPERATIONS"
+    },
+    {
+      "path": "tw-war/deciat.json",
+      "kind": "file",
+      "required": false,
+      "setting": "EDO_TW_WAR"
+    }
+  ]
+}

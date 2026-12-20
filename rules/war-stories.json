@@ -1,0 +1,412 @@
+{
+  "format": "edo-fw-stories/1",
+  "about": "Faction-war story chains (docs/faction-wars/SPEC-2026-11-20.md 6.11, owner decisions FW-D38/FW-D39). One chain per war, chosen at its start; the facts are drawn once and every later beat reuses them. Slots: {a} attacker, {b} defender, {winner}, {loser}, {system}, {asset} (the contested holding), {role}, {person}, {object}, {body}. Stages: start, quiet, incident, escalation, peak, winddown, attacker (attacker won, blitz included), defender (defender won, attack repelled), draw. A beat may carry \"powers\": [\"empire\"|\"federation\"|\"alliance\"|\"independent\"] to flavour it; untagged beats fit every war. Writers extend this file; no code change is needed.",
+  "causes": {
+    "feud": { "weight": 1.0, "incident": 0.6 },
+    "affair": { "weight": 1.0, "incident": 0.45 },
+    "court": { "weight": 1.0, "incident": 0.3 },
+    "violence": { "weight": 1.0, "incident": 0.95 },
+    "accident": { "weight": 1.0, "incident": 0.8 },
+    "diplomatic": { "weight": 1.0, "incident": 0.45 }
+  },
+  "hero": {
+    "hero.opening": [
+      { "title": "{commander} Turns the Tide in {system}", "text": "{commander}, flying for {winner}, broke the {loser} line at {asset} in the first days of the fighting. The war was decided before it could spread." },
+      { "title": "A Mercenary Decides the {system} War", "text": "Sources in {winner} credit {commander} with the decisive strikes that ended the opening battles in {system}. {loser} has put a price on the pilot's head." }
+    ],
+    "hero.war": [
+      { "title": "{commander} Hailed by {winner}", "text": "{winner} has thanked {commander} for leading the assaults that won the war in {system}. Frontline Solutions confirms the contract." },
+      { "title": "The Pilot Who Won {system}", "text": "{commander}, fighting for {winner}, delivered most of the victories that drove {loser} from {asset}." }
+    ],
+    "hero.loser": [
+      { "title": "Honourable Mention for {commander}", "text": "Although {loser} lost in {system}, its officers praised {commander} for holding the line at {asset} longer than anyone expected." },
+      { "title": "{winner} Seeks {commander}", "text": "{winner} has declared {commander}, who fought for {loser} in {system}, an enemy of the faction. Bounty hunters have taken note." }
+    ],
+    "hero.foothold": [
+      { "title": "{commander} Opens the Door to {system}", "text": "{a} credits {commander} with the missions that gave it a foothold in {system}." },
+      { "title": "Advance Scout for {a}", "text": "Agents of {a} arrived in {system} thanks to the work of {commander}, who ran its covert missions there." }
+    ],
+    "hero.liberation": [
+      { "title": "{commander} Liberates {system}", "text": "{commander}, flying for {winner}, led the fighting that freed {system} from {loser}. The ruined system celebrates." },
+      { "title": "Freedom for {system}", "text": "Residents of {system} have thanked {commander} for driving {loser} out. {winner} has promised to rebuild." }
+    ]
+  },  "chains": [
+    {
+      "id": "feud-old-blood",
+      "cause": "feud",
+      "facts": {
+        "role": ["the founding families", "two rival dock guilds", "the old mining clans"],
+        "object": ["a grudge older than the station charters", "the memory of the Blackout Riots", "a century of broken salvage pacts"],
+        "person": ["a retired militia captain", "the eldest guild matriarch", "a well-known agitator"]
+      },
+      "beats": {
+        "start": [
+          { "title": "Old Hatreds Stir in {system}", "text": "Tension between {a} and {b} in {system} has flared again. Locals trace it to {object} between {role}." },
+          { "title": "{a} and {b} Trade Threats", "text": "Officials of {a} have accused {b} of reviving {object}. Observers in {system} fear the feud will not stay verbal." }
+        ],
+        "quiet": [
+          { "title": "Quiet Preparations in {system}", "text": "No shots have been fired, but {a} and {b} are recruiting mercenaries in {system}. Black-market traders report rising demand for weapons and contracts with illegal targets." },
+          { "title": "{system} Holds Its Breath", "text": "Both sides of the feud in {system} are buying arms and medicines. {person} has called on the population to stock up." }
+        ],
+        "incident": [
+          { "title": "Feud Turns Violent in {system}", "text": "After long disputes, an outbreak of violence by {a} supporters at {asset} sparked open hostilities in {system}. {person} was among the first to call for revenge." },
+          { "title": "Blood Spilled at {asset}", "text": "A brawl between {role} at {asset} ended with deaths on both sides. {a} and {b} have mobilised in {system}." }
+        ],
+        "escalation": [
+          { "title": "The {system} Feud Widens", "text": "Fighting between {a} and {b} has spread across {system}. Ground forces are moving on the settlements of both factions." },
+          { "title": "No Truce in Sight in {system}", "text": "Talks failed as {a} and {b} rejected any settlement of {object}. The conflict in {system} has escalated." }
+        ],
+        "peak": [
+          { "title": "{system} Burns", "text": "The feud between {a} and {b} has reached its fiercest point. Every settlement of both factions in {system} is now a battlefield." },
+          { "title": "Total War Over an Old Grudge", "text": "{person} described the fighting in {system} as the worst since {object} began. Neither {a} nor {b} will yield." }
+        ],
+        "winddown": [
+          { "title": "Guns Fall Silent in {system}", "text": "The fighting between {a} and {b} in {system} is over. Medical teams are treating the wounded from both sides." },
+          { "title": "Counting the Cost in {system}", "text": "With the feud's battles over, {system} faces a shortage of medicines and machinery parts." }
+        ],
+        "attacker": [
+          { "title": "{winner} Settles an Old Score", "text": "{winner} has prevailed over {loser} in {system} and seized {asset}. {person} declared {object} ended." },
+          { "title": "Feud Ends in Victory for {winner}", "text": "After a brief, violent campaign, {loser} has been driven from {asset} in {system}." }
+        ],
+        "defender": [
+          { "title": "{winner} Throws Back {loser}", "text": "{loser} failed to break {winner} in {system}. The defenders hold {asset}, and {object} remains unresolved." },
+          { "title": "Attack Repelled in {system}", "text": "Forces of {winner} repelled the assault of {loser} in {system}. {person} called it a lesson for generations." }
+        ],
+        "draw": [
+          { "title": "Exhausted Ceasefire in {system}", "text": "{a} and {b} have agreed to an uneasy ceasefire in {system}. {object} is no closer to an end." },
+          { "title": "Stalemate in the {system} Feud", "text": "Neither {a} nor {b} gained ground in {system}. Both sides have buried their dead and sworn to remember." }
+        ]
+      }
+    },
+    {
+      "id": "affair-court",
+      "cause": "affair",
+      "facts": {
+        "role": ["a patron of {a}", "a client senator of {b}", "a household steward"],
+        "person": ["the heir of {b}'s patron", "a celebrated courtier", "the consort of a senior patron"],
+        "object": ["a secret liaison", "an exchange of love letters", "a broken betrothal"]
+      },
+      "beats": {
+        "start": [
+          { "title": "Scandal at Court in {system}", "text": "Revelations of {object} between {role} and {person} have scandalised {system}. {b} demands satisfaction from {a}.", "powers": ["empire"] },
+          { "title": "Love Affair Rocks {system}", "text": "A scandal over {object} involving {person} has set {a} and {b} against each other in {system}." }
+        ],
+        "quiet": [
+          { "title": "Honour Must Be Answered", "text": "{b} has quietly hired mercenaries in {system} after the scandal over {person}. Weapons dealers report record sales.", "powers": ["empire"] },
+          { "title": "Whispers and Weapons in {system}", "text": "While the gossip about {person} spreads, both {a} and {b} are arming. Contracts against illegal targets have doubled in {system}." }
+        ],
+        "incident": [
+          { "title": "Duel Turns into Battle at {asset}", "text": "A duel of honour over {person} at {asset} ended in a firefight between guards of {a} and {b}. Hostilities have begun in {system}.", "powers": ["empire"] },
+          { "title": "Scandal Turns Violent in {system}", "text": "Supporters of {a} attacked {asset} after new details of {object} emerged. {b} has mobilised." }
+        ],
+        "escalation": [
+          { "title": "The Affair Becomes a War", "text": "What began as {object} has become open war in {system}. {a} and {b} have committed ground forces." },
+          { "title": "Patrons Take Sides in {system}", "text": "Allies of {a} and {b} have been drawn into the conflict over {person}. The fighting in {system} is spreading." }
+        ],
+        "peak": [
+          { "title": "{system} at the Brink", "text": "The war over {person} has reached its peak. Every settlement held by {a} or {b} in {system} is contested." },
+          { "title": "No Way Back for {a} and {b}", "text": "Reconciliation between {a} and {b} now looks impossible. {role} has fled {system}." }
+        ],
+        "winddown": [
+          { "title": "The Duelists Withdraw", "text": "The fighting in {system} has ended. {person} has not been seen in public since the battles." },
+          { "title": "Aftermath of the {system} Scandal", "text": "Hospitals in {system} are full after the war over {object}. Medicines are in short supply." }
+        ],
+        "attacker": [
+          { "title": "{winner} Avenges Its Honour", "text": "{winner} has defeated {loser} and taken {asset} in {system}. The affair of {person} is considered closed." },
+          { "title": "Scandal Costs {loser} Dearly", "text": "{loser} lost {asset} in {system} after a short war over {object}." }
+        ],
+        "defender": [
+          { "title": "{winner} Stands Firm", "text": "{winner} repelled {loser} in {system}. The scandal over {person} has left {loser} weakened and ridiculed." },
+          { "title": "Failed Revenge in {system}", "text": "The attack of {loser} over {object} broke against the defences of {winner} at {asset}." }
+        ],
+        "draw": [
+          { "title": "A Truce Over {person}", "text": "{a} and {b} agreed to a ceasefire in {system}. The scandal remains the talk of the system." },
+          { "title": "No Winner in the {system} Affair", "text": "Neither {a} nor {b} could claim victory. Mediators hope {object} will fade from memory." }
+        ]
+      }
+    },
+    {
+      "id": "affair-boardroom",
+      "cause": "affair",
+      "facts": {
+        "role": ["a board member of {a}", "the chief counsel of {b}", "a senior executive of {a}"],
+        "person": ["the spouse of {b}'s chairman", "a rising media personality", "a shareholder's daughter"],
+        "object": ["a mistress scandal", "leaked private messages", "a secret hotel suite booking"]
+      },
+      "beats": {
+        "start": [
+          { "title": "Boardroom Scandal in {system}", "text": "Revelations of {object} involving {role} and {person} have soured relations between {a} and {b} in {system}.", "powers": ["federation"] },
+          { "title": "Tabloids Ignite a Feud in {system}", "text": "A media storm over {object} has driven {a} and {b} to the edge of war in {system}." }
+        ],
+        "quiet": [
+          { "title": "Lawyers First, Mercenaries Next", "text": "{b} is hiring private security in {system} while the scandal over {person} unfolds. Weapons shipments are up sharply." },
+          { "title": "Contracts on the Black Market", "text": "Covert contracts naming {a} assets have appeared in {system} since the scandal over {object} broke." }
+        ],
+        "incident": [
+          { "title": "Paparazzi Clash Ends in Gunfire", "text": "A confrontation at {asset} between security of {a} and {b} turned deadly. The scandal over {person} has become a war in {system}." },
+          { "title": "Violence at {asset}", "text": "After long disputes, an outbreak of violence by {a} security at {asset} sparked hostilities in {system}." }
+        ],
+        "escalation": [
+          { "title": "Hostile Takeover by Force", "text": "{a} and {b} have escalated the dispute over {object} into open fighting across {system}." },
+          { "title": "Shareholders Flee {system}", "text": "Investors are pulling out of {system} as {a} and {b} commit ground troops." }
+        ],
+        "peak": [
+          { "title": "War of the Boardrooms", "text": "The conflict in {system} is at its height. {person} has issued a statement blaming {role}." },
+          { "title": "{system} Markets in Turmoil", "text": "Fighting rages at every settlement of {a} and {b} in {system}. Trading has all but stopped." }
+        ],
+        "winddown": [
+          { "title": "Lawyers Return to {system}", "text": "The fighting between {a} and {b} has ended. Damage claims are already being filed." },
+          { "title": "Rebuilding After the Scandal", "text": "{system} needs machinery parts and medicines after the war over {object}." }
+        ],
+        "attacker": [
+          { "title": "{winner} Wins the Scandal War", "text": "{winner} has taken {asset} from {loser} in {system}. {role} has resigned." },
+          { "title": "{loser} Pays for {object}", "text": "The scandal ended in defeat for {loser}, which lost {asset} in {system}." }
+        ],
+        "defender": [
+          { "title": "{winner} Weathers the Storm", "text": "{winner} repelled {loser} in {system} and kept {asset}. {person} has left the system." },
+          { "title": "Takeover Attempt Fails", "text": "The attack of {loser} on {asset} in {system} has failed." }
+        ],
+        "draw": [
+          { "title": "Settlement Out of Court", "text": "{a} and {b} signed a ceasefire in {system}. The terms of the settlement over {object} remain sealed." },
+          { "title": "Stalemate in {system}", "text": "Neither side won the war over {person}. Both {a} and {b} say they were wronged." }
+        ]
+      }
+    },
+    {
+      "id": "court-claim",
+      "cause": "court",
+      "facts": {
+        "role": ["the system arbitration court", "a planetary land registry", "a trade tribunal"],
+        "object": ["mining rights on {body}", "the title to {asset}", "a disputed trade licence"],
+        "body": ["{system} 2", "{system} 3 a", "{system} 5 c"],
+        "person": ["a senior magistrate", "the chief surveyor", "a tribunal clerk"]
+      },
+      "beats": {
+        "start": [
+          { "title": "Court Battle Over {object}", "text": "{a} has challenged {b} before {role} over {object} in {system}. Neither side accepts the court's authority." },
+          { "title": "Litigation Turns Hostile in {system}", "text": "A long-running case over {object} has collapsed. {a} accuses {b} of bribing {person}." }
+        ],
+        "quiet": [
+          { "title": "Lawyers Out, Mercenaries In", "text": "With the case over {object} stalled, {a} and {b} are recruiting mercenaries in {system}. Arms and medicines are selling fast." },
+          { "title": "Arms Build-Up After Ruling", "text": "{b} refuses to recognise the ruling on {object}. Both sides are quietly arming in {system}." }
+        ],
+        "incident": [
+          { "title": "Bailiffs Shot at {asset}", "text": "Enforcement officers sent by {a} to seize {asset} were fired upon. The dispute over {object} has turned violent in {system}." },
+          { "title": "Surveyors Attacked in {system}", "text": "A survey team of {a} working on {object} was attacked near {asset}. Hostilities have broken out in {system}." }
+        ],
+        "escalation": [
+          { "title": "The Claim War Widens", "text": "Fighting over {object} has spread across {system}. Ground forces of {a} and {b} are engaged." },
+          { "title": "{person} Flees {system}", "text": "As the war over {object} escalates, {person} has left {system} under escort." }
+        ],
+        "peak": [
+          { "title": "Every Settlement Contested", "text": "The war over {object} has reached its peak. All settlements of {a} and {b} in {system} are under fire." },
+          { "title": "No Court Can Stop It Now", "text": "{role} has suspended all hearings in {system} as the fighting reaches its height." }
+        ],
+        "winddown": [
+          { "title": "Hearings Resume in {system}", "text": "The fighting over {object} has ended. {role} has reopened its doors." },
+          { "title": "Damage Claims Pile Up", "text": "With the war over, {system} faces shortages of machinery parts and medicines." }
+        ],
+        "attacker": [
+          { "title": "{winner} Wins the Claim by Force", "text": "{winner} has taken {asset} from {loser}. {role} has recognised the new owner of {object}." },
+          { "title": "Verdict by Arms in {system}", "text": "{loser} lost {asset} after a short war over {object}." }
+        ],
+        "defender": [
+          { "title": "{winner} Keeps Its Title", "text": "{winner} repelled {loser} in {system}. The title to {object} stays with the defenders." },
+          { "title": "Claim Fails at the Gates", "text": "The attempt of {loser} to enforce its claim on {object} failed at {asset}." }
+        ],
+        "draw": [
+          { "title": "Back to Court", "text": "{a} and {b} accepted a ceasefire. The case over {object} returns to {role}." },
+          { "title": "No Ruling, No Victory", "text": "The war over {object} ended without a winner. Both sides have filed new appeals." }
+        ]
+      }
+    },
+    {
+      "id": "violence-raid",
+      "cause": "violence",
+      "facts": {
+        "role": ["masked gunmen", "a raiding party", "off-duty security troops"],
+        "object": ["an unprovoked raid", "a massacre of dock workers", "an attack on a supply convoy"],
+        "person": ["a local community leader", "a convoy pilot", "a settlement administrator"]
+      },
+      "beats": {
+        "start": [
+          { "title": "Unprovoked Attack in {system}", "text": "{role} linked to {a} carried out {object} against {b} in {system}. {b} vows to respond." },
+          { "title": "Outrage After {object}", "text": "{b} has accused {a} of {object} in {system}. {person} was among the victims." }
+        ],
+        "quiet": [
+          { "title": "{system} Arms Itself", "text": "Since {object}, both {a} and {b} have been hiring mercenaries in {system}. Medicines and weapons are in short supply." },
+          { "title": "A Tense Calm in {system}", "text": "No new attacks have been reported since {object}, but black-market contracts against {a} and {b} have multiplied." }
+        ],
+        "incident": [
+          { "title": "Fighting Erupts at {asset}", "text": "After long disputes, an outbreak of violence by {a} sparked hostilities in {system}. {asset} is the first battlefield." },
+          { "title": "{asset} Under Attack", "text": "{role} stormed {asset}. {b} has declared that a state of war exists with {a} in {system}." }
+        ],
+        "escalation": [
+          { "title": "Violence Spreads in {system}", "text": "The fighting that began with {object} has spread to the settlements of both {a} and {b}." },
+          { "title": "Reprisals in {system}", "text": "{b} has launched reprisals against {a} positions across {system}." }
+        ],
+        "peak": [
+          { "title": "{system} in Flames", "text": "The war between {a} and {b} has reached its fiercest point. No settlement in {system} is safe." },
+          { "title": "Casualties Mount in {system}", "text": "{person} has appealed for a humanitarian corridor as the fighting peaks." }
+        ],
+        "winddown": [
+          { "title": "The Shooting Stops in {system}", "text": "The fighting between {a} and {b} has ended. Investigations into {object} continue." },
+          { "title": "Wounded Evacuated from {system}", "text": "Medical convoys are evacuating the wounded after the war in {system}." }
+        ],
+        "attacker": [
+          { "title": "{winner} Seizes {asset}", "text": "{winner} has defeated {loser} and taken {asset} in {system}." },
+          { "title": "Raid Becomes Conquest", "text": "What began as {object} ended with {loser} losing {asset} to {winner}." }
+        ],
+        "defender": [
+          { "title": "{winner} Repels the Raiders", "text": "{winner} has driven off {loser} in {system} and holds {asset}. {person} demands justice for {object}." },
+          { "title": "Aggression Punished in {system}", "text": "The forces of {loser} were beaten back at {asset}. {loser} faces condemnation across the region." }
+        ],
+        "draw": [
+          { "title": "Ceasefire After {object}", "text": "{a} and {b} have agreed to stop fighting in {system}. Nobody has answered for {object}." },
+          { "title": "Bloody Stalemate in {system}", "text": "The war ended without a victor. {person} called the ceasefire fragile." }
+        ]
+      }
+    },
+    {
+      "id": "accident-collision",
+      "cause": "accident",
+      "facts": {
+        "role": ["a heavy freighter of {a}", "a {b} ore hauler", "a passenger liner"],
+        "object": ["a collision near {asset}", "a reactor leak at {asset}", "a docking accident at {asset}"],
+        "person": ["the freighter's captain", "the station's traffic controller", "a salvage crew chief"]
+      },
+      "beats": {
+        "start": [
+          { "title": "Deadly Accident in {system}", "text": "{object} involving {role} has killed dozens in {system}. {b} blames {a} for negligence." },
+          { "title": "{a} Denies Blame for {object}", "text": "{a} rejects the accusations of {b} after {object}. {person} has been detained." }
+        ],
+        "quiet": [
+          { "title": "Grief Turns to Anger in {system}", "text": "Since {object}, {b} has been hiring mercenaries in {system}. Demand for weapons and medicines is rising." },
+          { "title": "Compensation Talks Stall", "text": "{a} and {b} have failed to agree on compensation for {object}. Both are quietly arming." }
+        ],
+        "incident": [
+          { "title": "Mourners Clash at {asset}", "text": "A memorial for the victims of {object} ended in violence. Hostilities have broken out between {a} and {b} in {system}." },
+          { "title": "Revenge Attack at {asset}", "text": "Relatives of the victims of {object} attacked {a} personnel at {asset}. {system} is at war." }
+        ],
+        "escalation": [
+          { "title": "From Accident to War", "text": "The dispute over {object} has escalated into open fighting across {system}." },
+          { "title": "{person} Testifies as War Spreads", "text": "{person} has given evidence on {object} while ground forces of {a} and {b} clash in {system}." }
+        ],
+        "peak": [
+          { "title": "{system} Pays the Price", "text": "The war over {object} has reached its peak. All settlements of {a} and {b} in {system} are contested." },
+          { "title": "Hardliners Take Over", "text": "Calls for an inquiry into {object} have been drowned out by the fighting in {system}." }
+        ],
+        "winddown": [
+          { "title": "Inquiry Resumes in {system}", "text": "The fighting is over. The inquiry into {object} has resumed." },
+          { "title": "Salvage Crews Return", "text": "With the war over, {person} has led salvage crews back to the wreckage of {object}." }
+        ],
+        "attacker": [
+          { "title": "{winner} Exacts Compensation", "text": "{winner} has taken {asset} from {loser} as compensation for {object}." },
+          { "title": "{loser} Loses {asset}", "text": "The war over {object} ended in defeat for {loser} in {system}." }
+        ],
+        "defender": [
+          { "title": "{winner} Holds Firm After {object}", "text": "{winner} has repelled {loser} in {system} and keeps {asset}." },
+          { "title": "Revenge Denied in {system}", "text": "The attack of {loser} over {object} failed at {asset}." }
+        ],
+        "draw": [
+          { "title": "Joint Inquiry Agreed", "text": "{a} and {b} ended the fighting and agreed to a joint inquiry into {object}." },
+          { "title": "No Victor After {object}", "text": "The war in {system} ended in a ceasefire. The families of the victims are still waiting for answers." }
+        ]
+      }
+    },
+    {
+      "id": "diplomatic-honour",
+      "cause": "diplomatic",
+      "facts": {
+        "role": ["an envoy of {a}", "the patron of {b}", "a household senator"],
+        "object": ["an insult at a patronage banquet", "a snub during an imperial audience", "a slighted gift of slaves"],
+        "person": ["a senator of the Imperial Court", "{b}'s patron", "an Imperial herald"]
+      },
+      "beats": {
+        "start": [
+          { "title": "An Affront to Imperial Honour", "text": "{object} by {role} has offended {person}. {b} demands that {a} answer for it in {system}.", "powers": ["empire"] },
+          { "title": "Diplomatic Scandal in {system}", "text": "{a} and {b} have recalled their envoys after {object}." }
+        ],
+        "quiet": [
+          { "title": "Honour Guards Muster", "text": "{b} is gathering clients and mercenaries in {system} after {object}. Arms dealers report brisk trade.", "powers": ["empire"] },
+          { "title": "A Cold Silence in {system}", "text": "No apology has come for {object}. Both {a} and {b} are arming quietly." }
+        ],
+        "incident": [
+          { "title": "Honour Duel Becomes a Battle", "text": "Retainers of {a} and {b} clashed at {asset} over {object}. Hostilities have begun in {system}.", "powers": ["empire"] },
+          { "title": "Embassy Guards Open Fire", "text": "Guards at {asset} fired on a delegation of {a}. The scandal over {object} has turned violent." }
+        ],
+        "escalation": [
+          { "title": "Patrons Call Their Clients", "text": "The quarrel over {object} has drawn more houses into the war in {system}.", "powers": ["empire"] },
+          { "title": "War Over Protocol", "text": "Fighting over {object} has spread across {system}." }
+        ],
+        "peak": [
+          { "title": "Honour at Any Price", "text": "The war between {a} and {b} has reached its height. {person} refuses all mediation." },
+          { "title": "{system} Torn Apart", "text": "All settlements of {a} and {b} in {system} are now battlegrounds over {object}." }
+        ],
+        "winddown": [
+          { "title": "Heralds Announce a Pause", "text": "The fighting in {system} has ended. Envoys are returning to the negotiating table." },
+          { "title": "{system} Mourns Its Dead", "text": "After the war over {object}, {system} needs medicines and machinery parts." }
+        ],
+        "attacker": [
+          { "title": "Honour Restored for {winner}", "text": "{winner} has humbled {loser} and taken {asset} in {system}." },
+          { "title": "{loser} Pays for {object}", "text": "{loser} has lost {asset} in {system} to {winner}." }
+        ],
+        "defender": [
+          { "title": "{winner} Rebuffs {loser}", "text": "{winner} repelled the forces of {loser} in {system}. {person} declared the matter of {object} closed." },
+          { "title": "The Insult Stands", "text": "{loser} could not avenge {object}. Its attack on {asset} failed." }
+        ],
+        "draw": [
+          { "title": "An Honourable Truce", "text": "{a} and {b} exchanged hostages and agreed to a truce in {system}." },
+          { "title": "Neither Side Yields", "text": "The war over {object} ended in a stalemate. Diplomats call it a pause, not a peace." }
+        ]
+      }
+    },
+    {
+      "id": "diplomatic-leak",
+      "cause": "diplomatic",
+      "facts": {
+        "role": ["a lobbyist for {a}", "a trade attache of {b}", "a congressional aide"],
+        "object": ["a leaked lobbying memo", "an intercepted trade cable", "a recorded insult at a summit"],
+        "person": ["a Federal congressman", "the {b} trade envoy", "an independent journalist"]
+      },
+      "beats": {
+        "start": [
+          { "title": "Leak Sparks Crisis in {system}", "text": "{object} exposed by {person} has caused a diplomatic crisis between {a} and {b} in {system}.", "powers": ["federation"] },
+          { "title": "Diplomatic Row in {system}", "text": "{b} accuses {role} of {object}. Relations with {a} are at a low." }
+        ],
+        "quiet": [
+          { "title": "Sanctions, Then Mercenaries", "text": "{a} and {b} have imposed sanctions on each other and are hiring mercenaries in {system}." },
+          { "title": "A War of Words in {system}", "text": "The row over {object} continues. Black-market contracts against both sides have multiplied." }
+        ],
+        "incident": [
+          { "title": "Protest Turns Violent at {asset}", "text": "A protest over {object} at {asset} turned into a firefight between {a} and {b}. {system} is at war." },
+          { "title": "Diplomats Attacked at {asset}", "text": "After long disputes, an outbreak of violence by {a} supporters at {asset} sparked hostilities in {system}." }
+        ],
+        "escalation": [
+          { "title": "Crisis Becomes War", "text": "The diplomatic row over {object} has escalated into open fighting across {system}." },
+          { "title": "Envoys Expelled from {system}", "text": "{a} and {b} have expelled each other's envoys as the fighting spreads." }
+        ],
+        "peak": [
+          { "title": "War at Its Height in {system}", "text": "All settlements of {a} and {b} in {system} are now contested. {person} calls it a tragedy." },
+          { "title": "No Talks While {system} Burns", "text": "Mediation has failed. The fighting over {object} is at its fiercest." }
+        ],
+        "winddown": [
+          { "title": "Diplomats Return to {system}", "text": "The fighting has ended. Delegations of {a} and {b} have resumed contact." },
+          { "title": "Rebuilding Trust in {system}", "text": "After the war over {object}, {system} needs medicines and machinery parts." }
+        ],
+        "attacker": [
+          { "title": "{winner} Prevails in {system}", "text": "{winner} has taken {asset} from {loser} after the crisis over {object}." },
+          { "title": "{loser} Loses the Diplomatic War", "text": "The row over {object} ended with {loser} losing {asset} in {system}." }
+        ],
+        "defender": [
+          { "title": "{winner} Holds {asset}", "text": "{winner} repelled {loser} in {system}. {person} has called for an inquiry into {object}." },
+          { "title": "Aggression Over a Leak Fails", "text": "The attack of {loser} on {asset} has failed." }
+        ],
+        "draw": [
+          { "title": "Ceasefire Signed in {system}", "text": "{a} and {b} have signed a ceasefire. The memo at the heart of the row remains classified." },
+          { "title": "No Winner in the {system} Crisis", "text": "The war over {object} ended without a victor." }
+        ]
+      }
+    }
+  ]
+}

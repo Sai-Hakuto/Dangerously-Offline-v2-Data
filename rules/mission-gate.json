@@ -1,0 +1,636 @@
+{
+  "schema": 1,
+  "source": "Local/Tests/DangerouslyOffline.Tests/Missions/MissionReplayTests (private corpus replay, see MISSION-REPLAY.md)",
+  "templates": {
+    "79934": {
+      "template": "Mission_Altruism",
+      "family": "Altruism",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "79935": {
+      "template": "Mission_AltruismCredits",
+      "family": "AltruismCredits",
+      "status": "green",
+      "evidenceRuns": 8,
+      "date": "2026-11-03"
+    },
+    "79936": {
+      "template": "Mission_Assassinate",
+      "family": "Assassinate",
+      "status": "green",
+      "evidenceRuns": 1,
+      "date": "2026-11-03"
+    },
+    "79941": {
+      "template": "Mission_Assassinate_Illegal_BLOPS_Industrial",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "79950": {
+      "template": "Mission_Assassinate_Planetary_Expansion",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "79953": {
+      "template": "Mission_Assassinate",
+      "family": "AssassinationWing",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "79954": {
+      "template": "Mission_Collect_Industrial",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "79959": {
+      "template": "Mission_Collect_Industrial",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "79960": {
+      "template": "Mission_Courier",
+      "family": "Courier",
+      "status": "green",
+      "evidenceRuns": 2,
+      "date": "2026-11-03"
+    },
+    "79966": {
+      "template": "Mission_Delivery",
+      "family": "Delivery",
+      "status": "green",
+      "evidenceRuns": 2,
+      "date": "2026-11-03"
+    },
+    "79969": {
+      "template": "Mission_Delivery",
+      "family": "DeliveryFounder",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "79972": {
+      "template": "Mission_Delivery_Scoop_War",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "79973": {
+      "template": "Mission_DeliveryWing_Boom",
+      "family": "DeliveryWing",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "79991": {
+      "template": "Mission_Massacre",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "79992": {
+      "template": "Mission_Massacre_Illegal_BLOPS",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "79996": {
+      "template": "Mission_Massacre_Legal_Military",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80001": {
+      "template": "Mission_MassacreWing",
+      "family": "Massacre",
+      "status": "red",
+      "evidenceRuns": 4,
+      "date": "2026-11-03"
+    },
+    "80002": {
+      "template": "Mission_Massacre_Skimmer_Expansion",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80005": {
+      "template": "MISSION_DisableMegaship",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80006": {
+      "template": "Mission_HackMegaship",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80007": {
+      "template": "Mission_Mining",
+      "family": "Mining",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80008": {
+      "template": "Mission_Mining",
+      "family": "MiningWing",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80009": {
+      "template": "Mission_OnFoot_Assassination_MB",
+      "family": "OnFootAssassination",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80010": {
+      "template": "Mission_OnFoot_AssassinationIllegal_MB",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80011": {
+      "template": "Mission_OnFoot_AssassinationIllegal_Covert_MB",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80014": {
+      "template": "Mission_OnFoot_Assassination_Covert_MB",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80015": {
+      "template": "Mission_OnFoot_Assassination_Hard_MB",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80016": {
+      "template": "Mission_OnFoot_Assassination_003",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80017": {
+      "template": "Mission_OnFoot_AssassinationIllegal",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80018": {
+      "template": "Mission_OnFoot_AssassinationIllegal_Covert",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80019": {
+      "template": "Mission_OnFoot_AssassinationIllegal_Hard_013",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80020": {
+      "template": "Mission_OnFoot_AssassinationIllegal_NCD_011",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80021": {
+      "template": "Mission_OnFoot_Assassination_Covert_003",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80022": {
+      "template": "Mission_OnFoot_Assassination_Hard_003",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80024": {
+      "template": "Mission_OnFoot_Collect_Contact_MB",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80025": {
+      "template": "Mission_OnFoot_Collect",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80026": {
+      "template": "Mission_OnFoot_Collect_Contact_003",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80027": {
+      "template": "Mission_OnFoot_Defence_MacGuffin_MB_EscapePod",
+      "family": "OnFootDefence",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80029": {
+      "template": "Mission_OnFoot_Delivery_Contact_MB",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80030": {
+      "template": "Mission_OnFoot_Delivery_Contact",
+      "family": "NpcDeliveryContact",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80031": {
+      "template": "Mission_OnFoot_Hack_Download_MB",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80032": {
+      "template": "Mission_OnFoot_Hack_Download_Covert_MB",
+      "family": "OnFootHackDownload",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80034": {
+      "template": "Mission_OnFoot_Hack_Upload_MB",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80035": {
+      "template": "Mission_OnFoot_Hack_Upload_Covert_MB",
+      "family": "OnFootHackUpload",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80036": {
+      "template": "Mission_OnFoot_Hack_Download_008",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80037": {
+      "template": "Mission_OnFoot_Hack_Download_Covert_003",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80039": {
+      "template": "Mission_OnFoot_Hack_Upload_004",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80041": {
+      "template": "Mission_OnFoot_Heist_MB",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80042": {
+      "template": "Mission_OnFoot_Heist_Covert_MB",
+      "family": "OnFootHeist",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80045": {
+      "template": "Mission_OnFoot_ProductionHeist_MB",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80047": {
+      "template": "Mission_OnFoot_ProductionHeist_NCD_MB",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80048": {
+      "template": "Mission_OnFoot_Heist_009",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80051": {
+      "template": "Mission_OnFoot_Heist_POI_002",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80052": {
+      "template": "Mission_OnFoot_ProductionHeist_003",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80053": {
+      "template": "Mission_OnFoot_ProductionHeist_Covert_007",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80054": {
+      "template": "Mission_OnFoot_ProductionHeist_NCD_007",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80055": {
+      "template": "Mission_OnFoot_Massacre_MB",
+      "family": "OnFootMassacre",
+      "status": "green",
+      "evidenceRuns": 1,
+      "date": "2026-11-03"
+    },
+    "80056": {
+      "template": "Mission_OnFoot_MassacreIllegal_MB",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80057": {
+      "template": "Mission_OnFoot_Massacre_005",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80060": {
+      "template": "Mission_OnFoot_OnslaughtIllegal_MB",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80062": {
+      "template": "Mission_OnFoot_Onslaught_003",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80063": {
+      "template": "Mission_OnFoot_OnslaughtIllegal",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80071": {
+      "template": "Mission_OnFoot_Sabotage_Power_MB",
+      "family": "OnFootSabotage",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80072": {
+      "template": "Mission_OnFoot_Sabotage_Power_Covert_MB",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80074": {
+      "template": "Mission_OnFoot_Sabotage_Production_MB",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80075": {
+      "template": "Mission_OnFoot_Sabotage_Production_Covert_MB",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80076": {
+      "template": "Mission_OnFoot_Sabotage_Production_NCD_MB",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80078": {
+      "template": "Mission_OnFoot_Sabotage_Power_Covert_004",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80080": {
+      "template": "Mission_OnFoot_Sabotage_Production_001",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80081": {
+      "template": "Mission_OnFoot_Sabotage_Production_Covert_003",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80082": {
+      "template": "Mission_OnFoot_Sabotage_Production_NCD_005",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80083": {
+      "template": "Mission_OnFoot_Salvage_MB",
+      "family": "OnFootSalvage",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80084": {
+      "template": "Mission_OnFoot_SalvageIllegal_MB",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80092": {
+      "template": "Mission_OnFoot_Smuggle_Contact",
+      "family": "NpcSmuggleContact",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80093": {
+      "template": "Mission_LongDistanceExpedition",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80094": {
+      "template": "Mission_PassengerBulk",
+      "family": "Passengers",
+      "status": "green",
+      "evidenceRuns": 2,
+      "date": "2026-11-03"
+    },
+    "80095": {
+      "template": "Mission_PassengerBulk_Evacuation_POLITICIAN_LEAVING",
+      "family": "PassengerEvacuation",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80097": {
+      "template": "Mission_Sightseeing",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80098": {
+      "template": "Mission_Sightseeing",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80099": {
+      "template": "Mission_PassengerVIP",
+      "family": "PassengerVIP",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80101": {
+      "template": "Mission_PassengerVIP",
+      "family": "PassengerVIPConflict",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80113": {
+      "template": "MISSION_Scan",
+      "family": "PlanetaryScan",
+      "status": "green",
+      "evidenceRuns": 1,
+      "date": "2026-11-03"
+    },
+    "80116": {
+      "template": "MISSION_Disable",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80117": {
+      "template": "Mission_Disable_BLOPS_Expansion",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80121": {
+      "template": "MISSION_Hack_BLOPS",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80124": {
+      "template": "Mission_Rescue_Planet",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80127": {
+      "template": "Mission_Rescue",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80130": {
+      "template": "Mission_Salvage",
+      "family": "Salvage",
+      "status": "red",
+      "evidenceRuns": 1,
+      "date": "2026-11-03"
+    },
+    "80132": {
+      "template": "MISSION_Salvage_Illegal",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    },
+    "80142": {
+      "template": "Mission_Smuggle_Anarchy",
+      "family": "",
+      "status": "unknown",
+      "evidenceRuns": 0,
+      "date": "2026-11-03"
+    }
+  }
+}

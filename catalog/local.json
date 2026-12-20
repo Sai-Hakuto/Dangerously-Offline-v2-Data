@@ -1,0 +1,99 @@
+{
+  "files": [
+    {
+      "file": "banks-central.v1.json",
+      "size": 2694,
+      "sha256": "59d0448ad556a83569a4081b5cdc1e76dc827b65c7600a02f01e27d029308629"
+    },
+    {
+      "file": "catalog-source.json",
+      "size": 3605,
+      "sha256": "0f5f3eb6ee6877e246f1abb3534b887e18c85688fcf4b63fbb81c4c151300214"
+    },
+    {
+      "file": "catalog.json",
+      "size": 90446,
+      "sha256": "f014df90ad594ccb653fbedb7bb7cbd3c61d8a48666b05cc278a6e831b39db23"
+    },
+    {
+      "file": "codex-regions.tsv",
+      "size": 134000,
+      "sha256": "f542a1b7f4cc211d0e88a7c920a0e57045d27dc493ba36bc195c45bb73a3726f"
+    },
+    {
+      "file": "economy-intensity.json",
+      "size": 43996,
+      "sha256": "d610e2d452f41e83af08624a4bb1ba065a73f11402abe707fe904a5a5a457ee9"
+    },
+    {
+      "file": "engineer-dialogue-en.json",
+      "size": 160221,
+      "sha256": "7b157aa12988b0eb28a2c157e4056b720b073850a0b5c9f222f4abfe6c8fd192"
+    },
+    {
+      "file": "hull-slot-classes.json",
+      "size": 40233,
+      "sha256": "ed3cfa73db6e9a6dcafeb999a2721bc071cf7b229537fb4b66ef9879d54ff4c7"
+    },
+    {
+      "file": "market-generator-intensity.json",
+      "size": 245130,
+      "sha256": "7ff49c08a3c830c3d4cf26c5d1a39c1947392bfcf6e07faab4882accd11016c4"
+    },
+    {
+      "file": "market-state-multipliers.tsv",
+      "size": 36103,
+      "sha256": "96d727c1953025ab8822d21930cd261d67913e720b4bb86cabace17648396b16"
+    },
+    {
+      "file": "massacre-client-data.json",
+      "size": 27238,
+      "sha256": "52fbfefdded5887d5a2057340a9870943a3f6690aaa33d3125d5c01c244807a3"
+    },
+    {
+      "file": "mission-texts.json",
+      "size": 402037,
+      "sha256": "8115fcd380fd3214a92da769962e37c97e3e7ed93e71169d56d4330a6dfc17a4"
+    },
+    {
+      "file": "module-names.json",
+      "size": 135631,
+      "sha256": "e6a3a92b26da54f1840ddd672a89d9175be8c241ccc863217171a1076487b168"
+    },
+    {
+      "file": "native-commodities-337337.json",
+      "size": 64866,
+      "sha256": "4cc972fd0d16ccf5753f196e3dc5142a204e94f3b5d80bf0c3b7ca9c485f3977"
+    },
+    {
+      "file": "native-commodities.json",
+      "size": 64866,
+      "sha256": "caec6f3f5fd8de387ea9d087901393c1a3843e188033efafc760a14f4cc57917"
+    },
+    {
+      "file": "native-materials.json",
+      "size": 14976,
+      "sha256": "3092765f358af670167d47cee0937acfb36b5ea91add8d9e4f67f3ede74827b3"
+    },
+    {
+      "file": "native-sidewinder-slots.json",
+      "size": 5471,
+      "sha256": "5cb6911be0ff7f3d639089d505f2dad91e40a466d790b4210b8c4d83109e2aa4"
+    },
+    {
+      "file": "passenger-routes.json",
+      "size": 22840,
+      "sha256": "c4126e1d9be04803e2d34af2d9b347ecd496715089b67928670faa8848998fe8"
+    },
+    {
+      "file": "scenario-definitions.json",
+      "size": 67200,
+      "sha256": "64e46b4171cf3915e05f39a0caa0eefff167a610538c47d6d9f6887ffcd795d7"
+    },
+    {
+      "file": "sights-catalogue.json",
+      "size": 93795,
+      "sha256": "19d0dc9d059636f08a26c4a77910fc10a0f2c0ca35440abec1fe9e06821c358c"
+    }
+  ]
+}

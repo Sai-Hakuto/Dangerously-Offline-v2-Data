@@ -1,0 +1,727 @@
+{
+  "format": "edo-director-registry/1",
+  "leaders": [
+    {
+      "id": 200010,
+      "home": 5031856116434,
+      "name": "A. Lavigny-Duval",
+      "bloc": "Empire",
+      "method": "order",
+      "focus": "High",
+      "partner": "Authoritarian"
+    },
+    {
+      "id": 200020,
+      "home": 2415692581235,
+      "name": "Aisling Duval",
+      "bloc": "Empire",
+      "method": "relief",
+      "focus": "Service",
+      "partner": "Democratic"
+    },
+    {
+      "id": 200030,
+      "home": 4481764758234,
+      "name": "Archon Delaine",
+      "bloc": "Independent",
+      "method": "raiding",
+      "focus": "Anarchy",
+      "partner": "Anarchic"
+    },
+    {
+      "id": 200050,
+      "home": 13865630573993,
+      "name": "Denton Patreus",
+      "bloc": "Empire",
+      "method": "mandate",
+      "focus": "Military",
+      "partner": "Authoritarian"
+    },
+    {
+      "id": 200060,
+      "home": 2832631665362,
+      "name": "Edmund Mahon",
+      "bloc": "Alliance",
+      "method": "trade",
+      "focus": "Agriculture",
+      "partner": "Corporate"
+    },
+    {
+      "id": 200070,
+      "home": 1694121331043,
+      "name": "Felicia Winters",
+      "bloc": "Federation",
+      "method": "relief",
+      "focus": "Service",
+      "partner": "Democratic"
+    },
+    {
+      "id": 200080,
+      "home": 3824408316259,
+      "name": "Li Yong-Rui",
+      "bloc": "Independent",
+      "method": "research",
+      "focus": "Industrial",
+      "partner": "Corporate"
+    },
+    {
+      "id": 200090,
+      "home": 11664996705689,
+      "name": "Pranav Antal",
+      "bloc": "Independent",
+      "method": "research",
+      "focus": "High Tech",
+      "partner": "Democratic"
+    },
+    {
+      "id": 200100,
+      "home": 6680922297058,
+      "name": "Yuri Grom",
+      "bloc": "Independent",
+      "method": "order",
+      "focus": "Military",
+      "partner": "Authoritarian"
+    },
+    {
+      "id": 200120,
+      "home": 5856355619546,
+      "name": "Zemina Torval",
+      "bloc": "Empire",
+      "method": "trade",
+      "focus": "Extraction",
+      "partner": "Corporate"
+    },
+    {
+      "id": 200130,
+      "home": 5031789105890,
+      "name": "Nakato Kaine",
+      "bloc": "Alliance",
+      "method": "autonomy",
+      "focus": "Extraction",
+      "partner": "Democratic"
+    },
+    {
+      "id": 200140,
+      "home": 4752121268587,
+      "name": "Jerome Archer",
+      "bloc": "Federation",
+      "method": "mandate",
+      "focus": "High",
+      "partner": "Authoritarian"
+    }
+  ],
+  "people": [
+    "Mira Venn",
+    "Tavi Orin",
+    "Ren Sato",
+    "Ilan Mere",
+    "Nora Kesh",
+    "Ari Solan",
+    "Pax Calder",
+    "Idris Fen",
+    "Asha Bell",
+    "Lev Ardin",
+    "Nika Tor",
+    "Tala Voss",
+    "Amal Eris",
+    "Elio Korr",
+    "Kira Vale",
+    "Lio Rann",
+    "Ona Vey",
+    "Tess Kalin",
+    "Aran Yul",
+    "Ines Marr"
+  ],
+  "links": {
+    "convoy.raided": [
+      "pirate.blockade",
+      "famine.relief",
+      "medical.emergency"
+    ],
+    "pirate.blockade": [
+      "fuel.shortage",
+      "famine.relief",
+      "medical.emergency"
+    ],
+    "order.military": [
+      "fuel.shortage",
+      "medical.emergency",
+      "labour.strike"
+    ],
+    "mine.collapse": [
+      "medical.emergency",
+      "labour.strike"
+    ],
+    "refinery.fire": [
+      "fuel.shortage",
+      "medical.emergency",
+      "labour.strike"
+    ],
+    "labour.strike": [
+      "fuel.shortage",
+      "famine.relief"
+    ],
+    "fuel.shortage": [
+      "convoy.raided",
+      "famine.relief",
+      "medical.emergency"
+    ],
+    "famine.relief": [
+      "medical.emergency",
+      "convoy.raided"
+    ],
+    "medical.emergency": [
+      "fuel.shortage",
+      "famine.relief"
+    ]
+  },
+  "pools": {
+    "Empire": ["order.military","convoy.raided","fuel.shortage"],
+    "Federation": ["medical.emergency","order.military","labour.strike"],
+    "Alliance": ["famine.relief","medical.emergency","fuel.shortage"],
+    "opening": [
+      "convoy.raided",
+      "order.military",
+      "medical.emergency",
+      "fuel.shortage"
+    ],
+    "siege": [
+      "famine.relief",
+      "medical.emergency",
+      "fuel.shortage"
+    ],
+    "resupply": [
+      "fuel.shortage",
+      "medical.emergency"
+    ]
+  },
+  "events": [
+    {
+      "id": "senate.charter",
+      "trigger": "civic",
+      "match": "Empire",
+      "en": ["Senate delegates contest a charter", "Two patrons in {system} have submitted rival bids for a freight charter. Dockworkers want the Senate to publish both sets of terms."],
+      "ru": ["Сенат рассматривает две заявки", "В системе {system} два патрона спорят за право распоряжаться грузовыми причалами. Докеры попросили сенаторов обнародовать условия обеих заявок."]
+    },
+    {
+      "id": "estate.stipend",
+      "trigger": "civic",
+      "match": "Empire",
+      "en": ["An estate opens its bursaries", "An imperial household in {system} has opened its navigation scholarships to apprentices without a patron. The first examinations take place in a cargo hall."],
+      "ru": ["Стипендии без покровителя", "Имперский дом в системе {system} открыл конкурс для штурманов без патрона. Первый экзамен примут в грузовом ангаре."]
+    },
+    {
+      "id": "court.appeal",
+      "trigger": "civic",
+      "match": "Empire",
+      "en": ["Imperial arbiters hear a port dispute", "A pilot guild in {system} has asked an imperial arbiter to review the docking privileges granted to a local noble house."],
+      "ru": ["Лоцманы обратились к арбитру", "Гильдия лоцманов в системе {system} оспаривает право кораблей местного дворянского дома заходить в док вне очереди."]
+    },
+    {
+      "id": "federal.audit",
+      "trigger": "civic",
+      "match": "Federation",
+      "en": ["Freight invoices reach a federal hearing", "Port officials in {system} must explain why three contractors invoiced the same unloading shift. The committee has called the night foreman."],
+      "ru": ["Конгресс проверяет портовые счета", "В системе {system} три подрядчика выставили счёт за одну разгрузочную смену. Комиссия вызвала на слушания ночного бригадира."]
+    },
+    {
+      "id": "union.vote",
+      "trigger": "civic",
+      "match": "Federation",
+      "en": ["Shift workers vote on a shorter rota", "A federal union in {system} is holding a ballot on shorter shifts. The terminal operator has offered a trial at one docking bay."],
+      "ru": ["Профсоюз голосует за короткие смены", "В системе {system} профсоюз вынес на голосование сокращение смен. Оператор терминала готов провести эксперимент у одного шлюза."]
+    },
+    {
+      "id": "federal.shares",
+      "trigger": "civic",
+      "match": "Federation",
+      "en": ["Pension fund questions a port merger", "The largest pension fund in {system} will withhold its vote on a terminal merger until both operators disclose their maintenance debts."],
+      "ru": ["Пенсионный фонд требует отчёт", "Крупнейший фонд системы {system} отложил голосование о слиянии портов. Акционеры хотят знать, сколько обе компании задолжали ремонтным бригадам."]
+    },
+    {
+      "id": "assembly.veto",
+      "trigger": "civic",
+      "match": "Alliance",
+      "en": ["Local delegates seek an exemption", "Delegates from {system} have asked the Alliance Assembly to let small ports keep their own cargo inspection schedules."],
+      "ru": ["Делегаты отстаивают местные правила", "Представители системы {system} просят Ассамблею Альянса сохранить за малыми портами право самим назначать сроки досмотра."]
+    },
+    {
+      "id": "cooperative.ledger",
+      "trigger": "civic",
+      "match": "Alliance",
+      "en": ["Cooperatives open a common ledger", "Three independent crews in {system} have agreed to share spare containers. Each port keeps its own tariffs under the compact."],
+      "ru": ["Кооперативы объединили резервы", "Три экипажа системы {system} договорились делиться свободными контейнерами. По условиям соглашения каждый порт сохраняет свои тарифы."]
+    },
+    {
+      "id": "assembly.rescue",
+      "trigger": "civic",
+      "match": "Alliance",
+      "en": ["Mutual aid pact goes to a vote", "Councils in {system} are voting on a shared rescue service. A smaller settlement has insisted on a rotating chair."],
+      "ru": ["Советы обсуждают взаимопомощь", "В системе {system} обсуждают общую спасательную службу. Малое поселение добилось ротации председателя совета."]
+    },
+    {
+      "id": "freeport.berths",
+      "trigger": "civic",
+      "match": "Independent",
+      "en": ["Freeport crews agree to share berths", "Independent operators in {system} have agreed to take turns using the night berths after a week of talks."],
+      "ru": ["Свободный порт делит места", "После недели переговоров независимые перевозчики системы {system} утвердили очередность ночных швартовок."]
+    },
+    {
+      "id": "local.arbitration",
+      "trigger": "civic",
+      "match": "Independent",
+      "en": ["A tug crew wins an arbitration case", "Independent mediators in {system} awarded salvage rights to the tug that first restored power to a drifting freighter."],
+      "ru": ["Арбитры поддержали буксир", "В системе {system} право на спасённый груз получил экипаж буксира, первым подавший питание на дрейфующий транспорт."]
+    },
+    {
+      "id": "lavigny.judges",
+      "trigger": "leader",
+      "match": "200010",
+      "en": ["Circuit judges review docking levies", "The office of {leader} has sent circuit judges to {system}. Merchants are presenting receipts for disputed port levies."],
+      "ru": ["Выездной суд проверит сборы", "Канцелярия {leader} направила судей в систему {system}. Торговцы предъявляют квитанции по спорным портовым сборам."]
+    },
+    {
+      "id": "aisling.indenture",
+      "trigger": "leader",
+      "match": "200020",
+      "en": ["A new start for indentured crews", "A foundation backed by {leader} has opened an advice desk in {system} for workers seeking release from inherited contracts."],
+      "ru": ["Помощь зависимым работникам", "В системе {system} фонд при поддержке {leader} открыл приёмную для семей, добивающихся расторжения наследственных трудовых контрактов."]
+    },
+    {
+      "id": "delaine.toll",
+      "trigger": "leader",
+      "match": "200030",
+      "en": ["Hauliers dispute a second toll", "Independent captains in {system} say two groups claiming to represent {leader} have asked them to pay for the same passage."],
+      "ru": ["Двойная дань на одном маршруте", "В системе {system} две группы называют себя людьми {leader}. Капитаны жалуются, что за один и тот же проход с них требуют плату дважды."]
+    },
+    {
+      "id": "patreus.debt",
+      "trigger": "leader",
+      "match": "200050",
+      "en": ["Shipyard debt talks reopen", "Representatives of {leader} have offered the yards of {system} longer repayment terms in exchange for priority repair slots."],
+      "ru": ["Верфи обсуждают условия долга", "Представители {leader} предлагают верфям системы {system} рассрочку в обмен на первоочередной ремонт кораблей."]
+    },
+    {
+      "id": "mahon.tariffs",
+      "trigger": "leader",
+      "match": "200060",
+      "en": ["A tariff compact for small exporters", "The trade office of {leader} is canvassing exporters in {system} about a single customs form for independent cooperatives."],
+      "ru": ["Единая декларация для кооперативов", "Торговое представительство {leader} в системе {system} обсуждает с малыми экспортёрами единый бланк для прохождения таможни."]
+    },
+    {
+      "id": "winters.schools",
+      "trigger": "leader",
+      "match": "200070",
+      "en": ["A school between shifts", "A programme sponsored by {leader} is funding night classes for dock families in {system}. The union has offered its meeting hall."],
+      "ru": ["Школа между сменами", "В системе {system} при поддержке {leader} открываются вечерние классы для семей портовиков. Профсоюз предоставил зал собраний."]
+    },
+    {
+      "id": "li.patent",
+      "trigger": "leader",
+      "match": "200080",
+      "en": ["Research licences offered to local workshops", "Engineers working with {leader} have offered workshops in {system} a trial licence for a diagnostic sensor. Repair cooperatives want access to the calibration data."],
+      "ru": ["Мастерские требуют доступ к измерениям", "Инженеры {leader} предложили мастерским системы {system} испытать диагностический датчик. Ремонтники просят открыть калибровочные данные."]
+    },
+    {
+      "id": "antal.archive",
+      "trigger": "leader",
+      "match": "200090",
+      "en": ["Volunteers debate a shared archive", "Researchers associated with {leader} are inviting residents of {system} to contribute memories to a voluntary archive. A public panel will hear requests for deletion."],
+      "ru": ["Кто распоряжается воспоминаниями", "В системе {system} исследователи движения {leader} собирают добровольный архив воспоминаний. Заявки на удаление рассмотрит общественный совет."]
+    },
+    {
+      "id": "grom.ports",
+      "trigger": "leader",
+      "match": "200100",
+      "en": ["Inspection teams answer to local ports", "A delegation from {leader} is negotiating with portmasters in {system} over who may sign off independent cargo inspections."],
+      "ru": ["Кто подпишет акт досмотра", "Делегация {leader} обсуждает с начальниками портов системы {system} право подтверждать результаты независимых грузовых проверок."]
+    },
+    {
+      "id": "torval.smelter",
+      "trigger": "leader",
+      "match": "200120",
+      "en": ["Ore contracts divide refiners", "Buyers acting for {leader} are seeking exclusive contracts in {system}. Smaller refiners are pooling orders to keep a second supplier."],
+      "ru": ["Переработчики ищут второго поставщика", "Закупщики {leader} добиваются исключительных прав на поставки в системе {system}. Малые заводы объединяют заказы, чтобы сохранить альтернативного поставщика."]
+    },
+    {
+      "id": "kaine.council",
+      "trigger": "leader",
+      "match": "200130",
+      "en": ["Local councils demand a binding vote", "Delegates allied with {leader} have asked for a binding local vote before outside investors take seats on the port council in {system}."],
+      "ru": ["Местные советы требуют голосования", "Сторонники {leader} в системе {system} требуют местного референдума перед передачей мест в портовом совете внешним инвесторам."]
+    },
+    {
+      "id": "archer.audit",
+      "trigger": "leader",
+      "match": "200140",
+      "en": ["Port authority faces a records inquiry", "Officials from the office of {leader} are questioning contractors in {system} over missing shipment records. Civil groups have asked for a public hearing."],
+      "ru": ["В порту пропали записи о перевозках", "Сотрудники ведомства {leader} выясняют, куда исчезли накладные в системе {system}. Гражданские объединения требуют открытых слушаний."]
+    },
+    {
+      "id": "alien.signal",
+      "trigger": "alien",
+      "match": "Alert",
+      "en": ["Unusual signals put ports on alert", "Controllers in {system} have flagged possible Thargoid contacts. Passenger operators are reviewing alternate destinations while the alert remains in force."],
+      "ru": ["Порты перешли в режим тревоги", "Диспетчеры системы {system} отмечают возможные контакты с таргоидами. На время тревоги перевозчики уточняют запасные пункты назначения."]
+    },
+    {
+      "id": "alien.watch",
+      "trigger": "alien",
+      "match": "Alert",
+      "en": ["Night watch extended", "An extra watch has been posted in {system} after a Thargoid alert. Crews are comparing observations before issuing another bulletin."],
+      "ru": ["Ночную вахту продлили", "После тревоги в системе {system} выставили дополнительную вахту. Экипажи сверяют наблюдения за таргоидами до следующей сводки."]
+    },
+    {
+      "id": "alien.triage",
+      "trigger": "alien",
+      "match": "Invasion",
+      "en": ["Clinics receive evacuees", "With the Thargoid invasion of {system} under way, medical crews are reuniting evacuees with relatives using handwritten passenger lists."],
+      "ru": ["Врачи сверяют списки эвакуированных", "Вторжение таргоидов в систему {system} продолжается. Медики по рукописным спискам помогают эвакуированным найти родных."]
+    },
+    {
+      "id": "alien.convoy",
+      "trigger": "alien",
+      "match": "Invasion",
+      "en": ["Rescue flights report a skirmish", "Crews returning from {system} report a brief clash with Thargoids near an evacuation convoy. The final transport has checked in."],
+      "ru": ["Стычка на маршруте эвакуации", "На обратном пути из системы {system} спасатели сообщили о короткой стычке с таргоидами у каравана. Последний транспорт вышел на связь."]
+    },
+    {
+      "id": "alien.silence",
+      "trigger": "alien",
+      "match": "Controlled",
+      "en": ["Families keep a listening watch", "Thargoids hold {system}. Families of displaced crews are keeping a shared register of the last messages received from its stations."],
+      "ru": ["Семьи дежурят в эфире", "Систему {system} контролируют таргоиды. Семьи эвакуированных ведут общий журнал последних сообщений со станций."]
+    },
+    {
+      "id": "alien.maps",
+      "trigger": "alien",
+      "match": "Controlled",
+      "en": ["Cartographers mark a closed route", "As {system} remains under Thargoid control, surveyors are recording abandoned freight routes for a future return."],
+      "ru": ["Картографы отмечают заброшенные трассы", "Пока {system} остаётся под контролем таргоидов, картографы собирают данные о старых маршрутах на случай возвращения."]
+    },
+    {
+      "id": "alien.repair",
+      "trigger": "alien",
+      "match": "Recovery",
+      "en": ["The first repair rota", "Repair crews in {system} have begun cataloguing damage left by the Thargoids. Restoring the civilian docks comes first."],
+      "ru": ["Первая ремонтная смена", "В системе {system} составляют перечень повреждений после ухода таргоидов. Первыми в очереди на ремонт стоят гражданские доки."]
+    },
+    {
+      "id": "alien.return",
+      "trigger": "alien",
+      "match": "Recovery",
+      "en": ["Families file return requests", "The recovery office in {system} has opened a register for displaced families. Inspectors are still checking residential decks."],
+      "ru": ["Семьи готовятся вернуться", "В системе {system} регистрируют заявки на возвращение после вторжения. Жилые палубы ещё проходят проверку."]
+    },
+    {
+      "id": "alien.encounter",
+      "trigger": "alien",
+      "match": "Skirmish",
+      "en": ["Brief encounter on the frontier", "Independent crews report a brief encounter with Thargoids in the {system} region. The patrol report does not establish a change in control."],
+      "ru": ["Короткая встреча на окраине", "Независимые экипажи сообщают о стычке с таргоидами в районе системы {system}. Данных о смене контроля нет."]
+    },
+    {
+      "id": "alien.blackbox",
+      "trigger": "alien",
+      "match": "Skirmish",
+      "en": ["A recorder comes home", "A survey crew has returned a flight recorder from a skirmish in the {system} region. The port archive is comparing the last transmission with other sightings."],
+      "ru": ["Самописец вернулся в порт", "Изыскатели доставили самописец с места стычки в районе системы {system}. Архивисты сверяют последнюю передачу с другими наблюдениями."]
+    },
+    {
+      "id": "tech.glass",
+      "trigger": "technology",
+      "en": ["Glass that shows its own cracks", "A materials laboratory has demonstrated a viewport laminate that changes colour near a growing crack. The next trial will put it through repeated pressure cycles."],
+      "ru": ["Стекло само покажет трещину", "Лаборатория показала покрытие иллюминатора, которое меняет цвет вокруг растущей трещины. Образцу предстоят испытания перепадами давления."]
+    },
+    {
+      "id": "tech.filters",
+      "trigger": "technology",
+      "en": ["A second use for refinery dust", "Engineers have built a water filter from the ceramic dust left by ore processing. The team has released the design to remote settlements for long-term trials."],
+      "ru": ["Фильтр из отходов производства", "Инженеры собрали фильтр для воды из керамической пыли, остающейся после переработки руды. Чертежи передали дальним поселениям для испытаний."]
+    },
+    {
+      "id": "tech.orchard",
+      "trigger": "technology",
+      "en": ["An orchard in a rotating drum", "A research team has grown its first crop of dwarf pears in a rotating greenhouse. The growers are now measuring how much water the roots return to the air."],
+      "ru": ["Сад во вращающемся барабане", "Во вращающейся теплице собрали первый урожай карликовых груш. Агрономы измеряют, сколько воды растения возвращают в воздух."]
+    },
+    {
+      "id": "tech.clock",
+      "trigger": "technology",
+      "en": ["An old pulsar corrects a new clock", "A university observatory has used a pulsar to identify a drift in a prototype navigation clock. Its students found the discrepancy in archived survey logs."],
+      "ru": ["Пульсар помог сверить часы", "Студенты обсерватории сравнили архивные наблюдения пульсара с показаниями опытных навигационных часов и обнаружили уход частоты."]
+    },
+    {
+      "id": "tech.battery",
+      "trigger": "technology",
+      "en": ["A cold start for rescue beacons", "A rescue cooperative has tested a battery that can restart a dormant beacon after months in shadow. It will publish failure results alongside successful trials."],
+      "ru": ["Холодный запуск аварийного маяка", "Спасатели проверили батарею, способную включить маяк после нескольких месяцев в тени. В открытый отчёт войдут и неудачные запуски."]
+    },
+    {
+      "id": "tech.translation",
+      "trigger": "technology",
+      "en": ["Subtitles for a noisy hangar", "A workshop has demonstrated a visor that captions speech over machinery noise. Dock crews say the hardest test was telling two similar ship names apart."],
+      "ru": ["Субтитры для шумного ангара", "В мастерской испытали визор, который выводит речь поверх шума машин. Труднее всего оказалось различить два похожих названия кораблей."]
+    },
+    {
+      "id": "tech.algae",
+      "trigger": "technology",
+      "en": ["Algae recover a rare coolant additive", "Biochemists have isolated a strain of algae that captures traces of a coolant additive from waste water. A pilot plant will test whether recovery pays for itself."],
+      "ru": ["Водоросли извлекают присадку из стоков", "Биохимики выделили водоросли, связывающие редкую присадку к хладагенту. Опытная установка покажет, окупится ли очистка."]
+    },
+    {
+      "id": "tech.tether",
+      "trigger": "technology",
+      "en": ["A cable with a memory", "A team of riggers has woven optical fibres through a cargo tether. Every hard pull leaves a record that inspectors can read before the next lift."],
+      "ru": ["Трос с памятью", "Такелажники вплели оптоволокно в грузовой трос. Каждый рывок оставляет запись, которую можно проверить перед следующим подъёмом."]
+    },
+    {
+      "id": "person.post",
+      "trigger": "people",
+      "en": ["A parcel arrives after twelve years", "{person} tracked a mislabelled parcel through four freight depots. Inside was a child's drawing of a station that has since been rebuilt."],
+      "ru": ["Посылка дошла через двенадцать лет", "Благодаря поискам {person} посылку с ошибочной маркировкой нашли на четвёртом складе. Внутри был детский рисунок станции, которую с тех пор перестроили."]
+    },
+    {
+      "id": "person.strings",
+      "trigger": "people",
+      "en": ["A concert on recycled strings", "{person} turned discarded tension wire into strings for a small orchestra. The first concert raised enough for a music room on a passenger deck."],
+      "ru": ["Концерт на списанных струнах", "По замыслу {person} оркестр сыграл на струнах из списанной проволоки. Сбора хватило на музыкальную комнату на пассажирской палубе."]
+    },
+    {
+      "id": "person.lantern",
+      "trigger": "people",
+      "en": ["The keeper of a retired beacon", "For twenty years {person} kept a beacon blinking on an obsolete trade route. Its final lens will go to the school where trainee pilots first learnt to recognise it."],
+      "ru": ["Последняя линза старого маяка", "Двадцать лет за маяком на заброшенной трассе шла вахта под руководством {person}. Линзу передадут школе, где курсанты учились узнавать его свет."]
+    },
+    {
+      "id": "person.kitchen",
+      "trigger": "people",
+      "en": ["A recipe crosses six systems", "A notebook collected by {person} contains six versions of the same dockside stew. The authors have been invited to cook together for the first time."],
+      "ru": ["Шесть систем и один рецепт", "В блокноте {person} нашлись шесть вариантов портовой похлёбки. Авторов рецептов впервые пригласили готовить за одним столом."]
+    },
+    {
+      "id": "person.map",
+      "trigger": "people",
+      "en": ["The chart with an extra star", "A faded mark on a chart led {person} to a family archive of early survey flights. The extra star turned out to be a pencilled rendezvous point."],
+      "ru": ["Лишняя звезда на карте", "Благодаря находке {person} в семейном архиве обнаружили записи первых экспедиций. Лишняя звезда на карте оказалась отметкой места встречи."]
+    },
+    {
+      "id": "person.race",
+      "trigger": "people",
+      "en": ["A tug wins the slow race", "{person} took first prize in a precision docking contest for retired tugs. Judges awarded the final point for bringing a cup of tea through the course intact."],
+      "ru": ["Буксир выиграл медленную гонку", "Главный приз состязания старых буксиров достался {person}. Решающее очко судьи присудили за чашку чая, которую довезли до финиша, не расплескав ни капли."]
+    },
+    {
+      "id": "person.garden",
+      "trigger": "people",
+      "en": ["A seed collection returns home", "An old survey case donated by {person} held seeds from a settlement's first harvest. Three have germinated in the community garden."],
+      "ru": ["Семена первой жатвы", "В старом экспедиционном ящике из коллекции {person} сохранились семена первого урожая поселения. Три уже проросли в общем саду."]
+    },
+    {
+      "id": "person.tape",
+      "trigger": "people",
+      "en": ["The lost voices of a shift change", "An archive curated by {person} has recovered a recording of the last shift at an old shipyard. Former workers recognised the foreman by his whistle."],
+      "ru": ["Голоса последней смены", "В архиве под руководством {person} восстановили запись последней смены старой верфи. Рабочие узнали бригадира по свисту."]
+    },
+    {
+      "id": "imperial.succession",
+      "trigger": "war",
+      "match": "Empire",
+      "en": ["Patrons dispute a wartime levy", "With {a} and {b} fighting in {system}, imperial patrons disagree over which estates should bear the cost of relief shipments."],
+      "ru": ["Патроны спорят о военном сборе", "Пока в системе {system} сражаются {a} и {b}, имперские патроны решают, какие дома оплатят помощь гражданским."]
+    },
+    {
+      "id": "federal.emergency",
+      "trigger": "war",
+      "match": "Federation",
+      "en": ["Federal committee calls witnesses", "A federal committee has asked representatives of {a} and {b} to account for civilian disruption during the fighting in {system}."],
+      "ru": ["Федеральная комиссия вызывает свидетелей", "Комиссия требует от представителей {a} и {b} отчёт о последствиях боёв для жителей системы {system}."]
+    },
+    {
+      "id": "alliance.mediation",
+      "trigger": "war",
+      "match": "Alliance",
+      "en": ["Assembly offers to host talks", "Alliance delegates have offered {a} and {b} a neutral meeting room to discuss civilian passage in {system}. Neither side has agreed to a ceasefire."],
+      "ru": ["Ассамблея предложила площадку для переговоров", "Делегаты Альянса пригласили {a} и {b} обсудить проход гражданских судов в системе {system}. Предложение ещё не означает перемирия."]
+    },
+    {
+      "id": "freeport.truce",
+      "trigger": "war",
+      "match": "Independent",
+      "en": ["Port masters request a quiet hour", "Port masters in {system} have asked {a} and {b} to leave one arrival window clear for civilian traffic."],
+      "ru": ["Порт просит час тишины", "Начальники портов системы {system} обратились к {a} и {b} с просьбой выделить одно окно для гражданских рейсов."]
+    },
+    {
+      "id": "front.rivals",
+      "trigger": "rivalry",
+      "en": ["Two leaders court the same port", "Delegates for {leader} and {rival} are seeking support from {faction} in {system}. Port officials are comparing the rival offers."],
+      "ru": ["Два лидера претендуют на поддержку порта", "Представители {leader} и {rival} добиваются поддержки фракции {faction} в системе {system}. Портовый совет сравнивает предложения."]
+    },
+    {
+      "id": "front.lobby",
+      "trigger": "rivalry",
+      "en": ["Local delegates hold the deciding vote", "In {system}, {faction} has received competing proposals from {leader} and {rival}. Its delegates want a public vote on port funding."],
+      "ru": ["Решение за местными делегатами", "В системе {system} фракция {faction} получила предложения от {leader} и {rival}. Делегаты хотят вынести финансирование портов на открытое голосование."]
+    },
+    {
+      "id": "front.party",
+      "trigger": "domestic",
+      "en": ["A dispute inside the bloc", "The camps of {leader} and {rival} disagree over who should speak for {system}. Local delegates from {faction} have called a separate meeting."],
+      "ru": ["Раскол внутри блока", "Сторонники {leader} и {rival} спорят о праве представлять систему {system}. Делегаты от {faction} созвали отдельное совещание."]
+    },
+    {
+      "id": "front.standoff",
+      "trigger": "contest",
+      "en": ["Port authority faces a challenge", "Supporters of {rival} have challenged the mandate of {leader} in {system}. Local faction {faction} has become the focus of negotiations."],
+      "ru": ["Мандат под вопросом", "В системе {system} сторонники {rival} оспаривают мандат {leader}. В центре переговоров оказалась фракция {faction}."]
+    },
+    {
+      "id": "front.campaign",
+      "trigger": "campaign",
+      "en": ["Open conflict over a trade corridor", "The contest between {leader} and {rival} in {system} has escalated into open conflict. The position of {faction} may decide who holds the corridor."],
+      "ru": ["Бои за торговый коридор", "Соперничество между {leader} и {rival} перешло в открытый конфликт в системе {system}. От позиции фракции {faction} зависит судьба коридора."]
+    },
+    {
+      "id": "front.vote",
+      "trigger": "ballot",
+      "en": ["Leadership vote begins", "Supporters of {rival} have forced a vote on the mandate of {leader} in {system}. Negotiators from {faction} are seeking guarantees for local jobs."],
+      "ru": ["Голосование о полномочиях", "Сторонники {rival} добились голосования о полномочиях {leader} в системе {system}. Фракция {faction} требует гарантий занятости."]
+    },
+    {
+      "id": "front.change",
+      "trigger": "transfer",
+      "en": ["Control changes hands", "The administration of {system} has passed from {leader} to {rival}. Delegates from {faction} are reviewing existing agreements."],
+      "ru": ["Система переходит под новый контроль", "В системе {system} прежняя администрация {leader} уступила полномочия представителям {rival}. Делегаты фракции {faction} пересматривают соглашения."]
+    },
+    {
+      "id": "front.hold",
+      "trigger": "hold",
+      "en": ["A challenge falls short", "The challenge from {rival} has ended. {leader} retains control of {system}. Delegates from {faction} are returning to the council."],
+      "ru": ["Смена власти не состоялась", "Попытка {rival} изменить расстановку сил завершилась. Контроль над системой {system} сохраняет {leader}. Делегаты фракции {faction} возвращаются в совет."]
+    },
+    {
+      "id": "front.pact",
+      "trigger": "pact",
+      "en": ["Local faction changes its backing", "Representatives of {faction} in {system} have shifted their backing from {leader} to {rival}. The system administration remains in place."],
+      "ru": ["Фракция сменила покровителя", "В системе {system} фракция {faction} перенесла поддержку с {leader} на {rival}. Состав администрации пока не изменился."]
+    },
+    {
+      "id": "front.pause",
+      "trigger": "pause",
+      "en": ["Rivals suspend their dispute", "With Thargoid activity in {system}, envoys of {leader} and {rival} have suspended their contest. Civilian safety is the first item on the agenda."],
+      "ru": ["Соперники отложили спор", "Из-за активности таргоидов в системе {system} представители {leader} и {rival} приостановили противостояние. Первым вопросом повестки стала безопасность жителей."]
+    },
+    {
+      "id": "lavigny.petition",
+      "trigger": "leader",
+      "match": "200010",
+      "en": ["An appeal from the outer docks", "Independent pilots in {system} have petitioned {leader} to let small crews challenge confiscation orders without hiring an imperial advocate."],
+      "ru": ["Прошение с окраинных причалов", "Пилоты системы {system} направили прошение в канцелярию {leader}. Они добиваются права оспаривать конфискацию груза без услуг имперского адвоката."]
+    },
+    {
+      "id": "aisling.shelter",
+      "trigger": "leader",
+      "match": "200020",
+      "en": ["Families secure temporary berths", "Volunteers backed by {leader} have negotiated a block of cabins in {system} for families left without work after their contracts ended."],
+      "ru": ["Каюты для семей без работы", "Волонтёры движения {leader} договорились о временном жилье в системе {system} для семей, оставшихся без работы по окончании контракта."]
+    },
+    {
+      "id": "delaine.auction",
+      "trigger": "leader",
+      "match": "200030",
+      "en": ["An auction without a catalogue", "An intermediary for {leader} has invited buyers in {system} to bid on sealed cargo. Local insurers refuse to cover the purchases."],
+      "ru": ["Торги вслепую", "Посредник от {leader} приглашает покупателей системы {system} на аукцион запечатанных контейнеров. Местные страховщики отказались покрывать такие сделки."]
+    },
+    {
+      "id": "patreus.apprentice",
+      "trigger": "leader",
+      "match": "200050",
+      "en": ["Cadets take up apprenticeships", "A shipyard college in {system} has accepted cadets sponsored by {leader}. The first term is devoted to keeping ageing transports in service."],
+      "ru": ["Курсанты пришли на верфь", "Колледж верфи в системе {system} принял курсантов по программе {leader}. Первый семестр они посвятят обслуживанию старых транспортов."]
+    },
+    {
+      "id": "mahon.customs",
+      "trigger": "leader",
+      "match": "200060",
+      "en": ["A trial route for perishables", "Negotiators for {leader} have invited growers in {system} to test a customs queue reserved for short-lived produce."],
+      "ru": ["Очередь для свежих продуктов", "Переговорщики {leader} предложили аграриям системы {system} испытать отдельную таможенную очередь для скоропортящихся грузов."]
+    },
+    {
+      "id": "winters.clinic",
+      "trigger": "leader",
+      "match": "200070",
+      "en": ["A travelling clinic seeks a berth", "The campaign office of {leader} is looking for a permanent berth in {system} for a clinic that serves rotating crews."],
+      "ru": ["Клиника ищет причал", "Представительство {leader} ищет в системе {system} постоянный причал для выездной клиники, обслуживающей сменные экипажи."]
+    },
+    {
+      "id": "li.warranty",
+      "trigger": "leader",
+      "match": "200080",
+      "en": ["Workshops test a shared warranty", "A supplier backed by {leader} has offered repair shops in {system} a common warranty for refurbished sensors."],
+      "ru": ["Гарантия на восстановленные датчики", "Поставщик при поддержке {leader} предложил мастерским системы {system} общую гарантию на восстановленные датчики."]
+    },
+    {
+      "id": "antal.classroom",
+      "trigger": "leader",
+      "match": "200090",
+      "en": ["A shared classroom opens", "A cooperative affiliated with {leader} has opened a virtual classroom in {system}. The first course recreates a historic trading voyage."],
+      "ru": ["Класс для виртуальных экспедиций", "В системе {system} при поддержке движения {leader} открылся виртуальный класс. На первом занятии ученики повторят путь старинной торговой экспедиции."]
+    },
+    {
+      "id": "grom.charter",
+      "trigger": "leader",
+      "match": "200100",
+      "en": ["A charter for independent pilots", "The office of {leader} has asked captains in {system} to draft a charter for crews operating without corporate sponsorship."],
+      "ru": ["Хартия вольных пилотов", "Представители {leader} предложили капитанам системы {system} подготовить хартию для экипажей, работающих без поддержки корпораций."]
+    },
+    {
+      "id": "torval.assay",
+      "trigger": "leader",
+      "match": "200120",
+      "en": ["Miners request a second assay", "Mining crews in {system} have asked buyers for {leader} to recognise an independent assay of ore grades before the next contract round."],
+      "ru": ["Горняки требуют повторной пробы", "В системе {system} горняки просят закупщиков {leader} признать независимую оценку качества руды до следующего раунда переговоров."]
+    },
+    {
+      "id": "kaine.workshop",
+      "trigger": "leader",
+      "match": "200130",
+      "en": ["Local workshops bid together", "Representatives of {leader} have helped small workshops in {system} form a joint bid for a maintenance tender previously open only to large firms."],
+      "ru": ["Мастерские объединили заявки", "При содействии {leader} мастерские системы {system} подали совместную заявку на обслуживание порта. Прежде в конкурсе участвовали только крупные фирмы."]
+    },
+    {
+      "id": "archer.oversight",
+      "trigger": "leader",
+      "match": "200140",
+      "en": ["Oversight board publishes its remit", "An oversight panel backed by {leader} in {system} will hear complaints over the retention of civilian travel records."],
+      "ru": ["Комиссия рассмотрит жалобы пассажиров", "Комиссия при поддержке {leader} в системе {system} рассмотрит жалобы на сроки хранения сведений о гражданских рейсах."]
+    },
+    {
+      "id": "imperial.hospice",
+      "trigger": "war",
+      "match": "Empire",
+      "en": ["Noble houses offer hospital berths", "Two imperial households in {system} have offered beds to civilians displaced by the fighting between {a} and {b}."],
+      "ru": ["Имперские дома открыли госпитали", "В системе {system} два дворянских дома предложили места для жителей, пострадавших в ходе боёв между {a} и {b}."]
+    },
+    {
+      "id": "federal.ballot",
+      "trigger": "war",
+      "match": "Federation",
+      "en": ["Election board weighs absentee ballots", "Fighting between {a} and {b} has stranded residents of {system} away from home. Federal officials are considering remote voting arrangements."],
+      "ru": ["Избиратели за пределами портов", "Из-за боёв между {a} и {b} часть жителей системы {system} не может вернуться домой. Комиссия изучает возможность дистанционного голосования."]
+    },
+    {
+      "id": "alliance.ferries",
+      "trigger": "war",
+      "match": "Alliance",
+      "en": ["Cooperatives pool ferry space", "Cooperatives in {system} are combining passenger lists to reunite families separated by the conflict between {a} and {b}."],
+      "ru": ["Кооперативы делят места на паромах", "Кооперативы системы {system} объединяют списки пассажиров, чтобы воссоединить семьи, разделённые конфликтом между {a} и {b}."]
+    },
+    {
+      "id": "freeport.shelter",
+      "trigger": "war",
+      "match": "Independent",
+      "en": ["Dockers open a shelter", "Crews in {system} have cleared a freight hall for residents displaced by the dispute between {a} and {b}."],
+      "ru": ["Докеры подготовили убежище", "В системе {system} портовые бригады освободили грузовой зал для жителей, покинувших дома из-за конфликта между {a} и {b}."]
+    }
+  ]
+}

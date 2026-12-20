@@ -1,0 +1,49 @@
+{
+  "format": "edo-onboarding/1",
+  "version": 2,
+  "comment": [
+    "Server-owned onboarding pack for self-registered commanders (docs/ONBOARDING.md). Every value is server data; the launcher only shows the display names.",
+    "startingCredits 30000: owner decision 2026-11-06.",
+    "tutorialsComplete true: owner decision 2026-11-06 (keep). Every native-accepted fresh profile used the explicit skip (StarterWorld --skip-onboarding); a fresh profile with incomplete tutorials stopped at MainMenu with Continue disabled (testing_tools/living-world/backend/MARKET-START.md, first native control).",
+    "Starts: docked at orbital stations in systems that are open to everyone (owner decision 2026-11-06: no permit-locked start, so Sol was removed). frameBody is the station's OWN body index as the client records it (journal Location/SupercruiseExit, BodyType Station), not its parent body. The galaxy packs know only the parent (Soyota/Gohar Hub: parent 21, captured frame 58); the server's station frame resolver answers the own index only after the client reported the station (GAL-27), so the pack keeps the recorded frames. With registration on, the server checks each docked start against its galaxy data at startup (OnboardingStations) and does not offer a start that fails.",
+    "validLandingPads: a list of client pad indices, never derived by the server (taxi end points write \"\", a shipyard transfer to another market writes none). Only the captured Gohar entry has one; the other starts omit it.",
+    "Ships: SideWinder is built by the pinned starter factory. Other hulls are built from the server's EDO_REFERENCE_PRICES list at runtime and are offered only when that list has a slot table for them."
+  ],
+  "startingCredits": 30000,
+  "tutorialsComplete": true,
+  "starts": [
+    {
+      "id": "deciat-garay",
+      "displayName": "Deciat (docked, Garay Terminal)",
+      "systemName": "Deciat",
+      "systemAddress": 6681123623626,
+      "stationName": "Garay Terminal",
+      "dock": { "frameBody": 60, "marketId": 3229756160 },
+      "evidence": "EVIDENCE: station body index 60 recorded by the client (journal SupercruiseExit, BodyType Station, official key generation, client-tree epoch 1; the system's bodies end at 52, so 60 is no star or planet). Market 3229756160, Coriolis Starport, 62 ls, pads S17/M18/L9, Dock+Market+Shipyard+Outfitting (station pack edo-station-pack/1, economy pack economy-20261029b). Not in the official permit catalogue; official system key present (system-keys-official-20261103b). The server resolver answers 15 (parent body), not the frame. No landing pad list (none captured). NOT live-verified as a fresh-commander docked start: same zero-pose docked shape as Gohar, owner live check required."
+    },
+    {
+      "id": "diso-shifnalport",
+      "displayName": "Diso (docked, Shifnalport)",
+      "systemName": "Diso",
+      "systemAddress": 3382521664226,
+      "stationName": "Shifnalport",
+      "dock": { "frameBody": 54, "marketId": 128161016 },
+      "evidence": "EVIDENCE: station body index 54 recorded by the client (journal SupercruiseExit, BodyType Station, official key generation, client-tree epoch 0; the system's bodies end at 43, so 54 is no star or planet). Market 128161016, Orbis Starport, 289 ls, pads S17/M18/L9, Dock+Market+Shipyard+Outfitting (station pack edo-station-pack/1). Not in the official permit catalogue; official system key present (system-keys-official-20261103b). No landing pad list (none captured). NOT live-verified as a fresh-commander docked start: same zero-pose docked shape as Gohar, owner live check required."
+    },
+    {
+      "id": "soyota-gohar",
+      "displayName": "Soyota (docked, Gohar Hub)",
+      "systemName": "Soyota",
+      "systemAddress": 5306734154442,
+      "stationName": "Gohar Hub",
+      "dock": { "frameBody": 58, "marketId": 3230086400, "validLandingPads": "24,38,1,31,39,8,16,23,9" },
+      "evidence": "PROVEN location facts: testing_tools/living-world/backend/fixtures/soyota-gohar-starter.json (station frame 58, market 3230086400, pads), bytes matching the owner's captured event37 Soyota save (MARKET-START.md); station name Gohar Hub, Coriolis, pads S17/M18/L9 (station pack). Soyota has NO official system key (the save gets the address^1 fallback key). The server resolver answers 21 (parent body Soyota 2), not the captured frame. NOT live-verified on the current server. RECORDED FAILURE: the last native docked attempt at Gohar (run fec2e1a455ce478c9c5cdfa5fcfac540, older runtime) reached save reader 0 and then failed at RPC2 (station geometry unaccepted, MARKET-START.md); owner live check required before use."
+    }
+  ],
+  "ships": [
+    { "id": "sidewinder", "displayName": "Sidewinder", "shipType": "SideWinder", "evidence": "PROVEN: pinned native Sidewinder slot table and sourced starter fit (NativeSidewinderSaveFactory, NativeStarterShipDefinition)." },
+    { "id": "eagle", "displayName": "Eagle", "shipType": "Eagle", "evidence": "INFERRED availability: stock fit from the server price list; offered only when the list carries an Eagle slot table." },
+    { "id": "hauler", "displayName": "Hauler", "shipType": "Hauler", "evidence": "INFERRED availability: stock fit from the server price list; offered only when the list carries a Hauler slot table." },
+    { "id": "adder", "displayName": "Adder", "shipType": "Adder", "evidence": "INFERRED availability: stock fit from the server price list; offered only when the list carries an Adder slot table." }
+  ]
+}
