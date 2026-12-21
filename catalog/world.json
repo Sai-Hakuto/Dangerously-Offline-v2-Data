@@ -3,6 +3,12 @@
   "version": "4.5-alpha.1",
   "archives": [
     {
+      "name": "edo-base-d3060cb6beb4.zip",
+      "size": 180938448,
+      "sha256": "d3060cb6beb44b1f82c356ce61acdd5525f16f0fed7d878f553d94d17e385d26",
+      "entries": 1892
+    },
+    {
       "name": "edo-economy-1538e940b4a4.zip",
       "size": 830891421,
       "sha256": "1538e940b4a411b6d9eedcb7ab43f6a027ef357d2c20adab1c4ecadad38f33e5",

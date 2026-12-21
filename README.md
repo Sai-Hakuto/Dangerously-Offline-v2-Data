@@ -2,7 +2,9 @@
 
 World data for a certain space game.
 
-The server reads `embedded/` and `rules/` at build time. The two world archives are separate release assets. Verify them before extracting to an empty directory.
+The server reads `embedded/` and `rules/` at build time. [Base resources, economy and galaxy](https://github.com/Sai-Hakuto/Dangerously-Offline-v2-Data/releases/tag/v4.5.0.2-alpha.1) are separate downloads. Web Setup fetches them automatically. To use local ZIPs, keep them compressed.
+
+For a manual check, put all three files in one folder and run the verifier.
 
 ```sh
 python tools/verify.py world /path/to/archives

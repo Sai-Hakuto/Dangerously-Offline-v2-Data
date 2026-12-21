@@ -2,6 +2,6 @@
 
 The economy and galaxy packs combine observations from [Spansh](https://www.spansh.co.uk/dumps), [EDSM](https://www.edsm.net/) and local observations. Station and carrier labels can include player-chosen names. Some systems use synthetic populations. The economy overlay contains observation identifiers.
 
-The project licence applies to our code and original tables. Third-party data retains its own terms. The world archives require a separate distribution review before public release.
+The project licence applies to our code and original tables. Third-party data and media retain their own terms.
 
-The local input inventory contains checksums only. Game installation files, media, account data and the base resource package are excluded.
+The local input inventory contains checksums only. The runtime ZIPs are release assets, separate from this source tree. The base resource archive includes media and runtime catalogues. The full standalone package includes all three data archives. You need your own compatible installation of Game 4.5.0.2 (337764).
