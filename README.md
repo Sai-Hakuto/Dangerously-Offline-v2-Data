@@ -2,13 +2,13 @@
 
 World data for a certain space game.
 
-[Web Setup](https://github.com/Sai-Hakuto/Dangerously-Offline-v2-Client/releases/download/alpha-40456047/EDO-Web-Setup.exe) · [Data ZIP](https://github.com/Sai-Hakuto/Dangerously-Offline-v2-Data/releases/download/edo-web-40456047/EDO-Data-40456047.zip)
+[Web Setup](https://github.com/Sai-Hakuto/Dangerously-Offline-v2-Client/releases/download/alpha-2b1fa545/EDO-Web-Setup.exe) · [Data ZIP](https://github.com/Sai-Hakuto/Dangerously-Offline-v2-Data/releases/download/edo-web-2b1fa545/EDO-Data-2b1fa545.zip)
 
 Run Web Setup to download everything automatically. For offline installation, download both files. Select the Data ZIP in Web Setup without extracting it.
 
-The new base adds coordinates for 117 surveyed systems and orbital placements for 150 stations. The server reads `embedded/` and `rules/` at build time.
+The public install uses one Data ZIP. The launcher downloads signed changes for the exact installed version. The server reads `embedded/` and `rules/` at build time.
 
-For a manual server setup, put the [base resources](https://github.com/Sai-Hakuto/Dangerously-Offline-v2-Data/releases/download/edo-web-40456047/edo-base-c5bbd5f410e5.zip) and the [economy and galaxy archives](https://github.com/Sai-Hakuto/Dangerously-Offline-v2-Data/releases/tag/v4.5.0.2-alpha.1) together and run the verifier.
+For the separate server-only release 40456047, put the [base resources](https://github.com/Sai-Hakuto/Dangerously-Offline-v2-Data/releases/download/edo-web-40456047/edo-base-c5bbd5f410e5.zip) and the [economy and galaxy archives](https://github.com/Sai-Hakuto/Dangerously-Offline-v2-Data/releases/tag/v4.5.0.2-alpha.1) together and run the verifier.
 
 ```sh
 python tools/verify.py world /path/to/archives
