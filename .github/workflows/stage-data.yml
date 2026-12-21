@@ -1,0 +1,54 @@
+name: Stage a verified Data ZIP
+on:
+  workflow_dispatch:
+    inputs:
+      revision:
+        description: Eight lowercase hexadecimal characters
+        required: true
+      sha256:
+        description: SHA-256 from the approved Data build
+        required: true
+      bytes:
+        description: Exact archive size in bytes
+        required: true
+      draft:
+        description: Numeric ID of the existing Data draft
+        required: true
+
+permissions: {}
+jobs:
+  mirror:
+    if: github.repository == 'Sai-Hakuto/Dangerously-Offline-v2-Data' && github.actor == github.repository_owner && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      REV: ${{ inputs.revision }}
+      SHA: ${{ inputs.sha256 }}
+      SIZE: ${{ inputs.bytes }}
+      DRAFT: ${{ inputs.draft }}
+    steps:
+      - name: Verify the exact bytes served by the project site
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$REV" =~ ^[0-9a-f]{8}$ && "$SHA" =~ ^[0-9a-f]{64}$ && "$SIZE" =~ ^[1-9][0-9]{0,9}$ && "$DRAFT" =~ ^[1-9][0-9]{0,14}$ ]]
+          (( SIZE < 2147483648 ))
+          curl --proto '=https' --retry 2 --max-time 600 --fail --silent --show-error \
+            --max-filesize "$SIZE" -o "stage-$REV.zip" \
+            "https://dangerously-offline.online/downloads/data/edo-web-$REV/EDO-Data-$REV.zip"
+          [[ "$(stat -c %s "stage-$REV.zip")" == "$SIZE" ]]
+          printf '%s  %s\n' "$SHA" "stage-$REV.zip" | sha256sum --check
+      - name: Attach only to the matching draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          endpoint="repos/$GITHUB_REPOSITORY/releases/$DRAFT"
+          release="$(gh api "$endpoint")"
+          jq -e --arg tag "edo-web-$REV" '.draft and .tag_name == $tag and .author.login == "Sai-Hakuto"' <<< "$release" >/dev/null
+          gh release upload "edo-web-$REV" "stage-$REV.zip" --repo "$GITHUB_REPOSITORY"
+          gh api "$endpoint" | jq -e --arg name "stage-$REV.zip" --arg sha "sha256:$SHA" --argjson size "$SIZE" \
+            '.draft and any(.assets[]; .name == $name and .state == "uploaded" and .size == $size and .digest == $sha)' >/dev/null
