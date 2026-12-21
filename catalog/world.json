@@ -1,12 +1,12 @@
 {
   "format": "edo-world/1",
-  "version": "4.5-alpha.1",
+  "version": "4.5-alpha.2",
   "archives": [
     {
-      "name": "edo-base-d3060cb6beb4.zip",
-      "size": 180938448,
-      "sha256": "d3060cb6beb44b1f82c356ce61acdd5525f16f0fed7d878f553d94d17e385d26",
-      "entries": 1892
+      "name": "edo-base-c5bbd5f410e5.zip",
+      "size": 180978363,
+      "sha256": "c5bbd5f410e56823223baa7346d4216debbb23f229a20870f6a107b622fae728",
+      "entries": 1898
     },
     {
       "name": "edo-economy-1538e940b4a4.zip",

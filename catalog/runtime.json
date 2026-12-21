@@ -132,6 +132,11 @@
       "required": false
     },
     {
+      "path": "director-stars.json",
+      "kind": "file",
+      "required": false
+    },
+    {
       "path": "director-campaign.json.gz",
       "kind": "file",
       "required": false

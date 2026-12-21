@@ -2,7 +2,9 @@
 
 World data for a certain space game.
 
-The server reads `embedded/` and `rules/` at build time. [Base resources, economy and galaxy](https://github.com/Sai-Hakuto/Dangerously-Offline-v2-Data/releases/tag/v4.5.0.2-alpha.1) are separate downloads. Web Setup fetches them automatically. To use local ZIPs, keep them compressed.
+Web Setup downloads the [Patch 1 base resources](https://github.com/Sai-Hakuto/Dangerously-Offline-v2-Data/releases/tag/edo-web-40456047) and the original [economy and galaxy archives](https://github.com/Sai-Hakuto/Dangerously-Offline-v2-Data/releases/tag/v4.5.0.2-alpha.1). Keep all three ZIPs compressed for local import.
+
+The new base adds coordinates for 117 surveyed systems and orbital placements for 150 stations. The server reads `embedded/` and `rules/` at build time.
 
 For a manual check, put all three files in one folder and run the verifier.
 
