@@ -2,7 +2,7 @@
 
 World data for a certain space game.
 
-[Web Setup](https://github.com/Sai-Hakuto/Dangerously-Offline-v2-Client/releases/download/alpha-06c6d6ea/EDO-Web-Setup.exe) · [Data ZIP](https://github.com/Sai-Hakuto/Dangerously-Offline-v2-Data/releases/download/edo-web-06c6d6ea/EDO-Data-06c6d6ea.zip)
+[Web Setup](https://github.com/Sai-Hakuto/Dangerously-Offline-v2-Client/releases/download/alpha-f8169520/EDO-Web-Setup.exe) · [Data ZIP](https://github.com/Sai-Hakuto/Dangerously-Offline-v2-Data/releases/download/edo-web-06c6d6ea/EDO-Data-06c6d6ea.zip)
 
 Run Web Setup to download everything automatically. For offline installation, download both files. Select the Data ZIP in Web Setup without extracting it.
 
